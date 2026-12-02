@@ -1,0 +1,247 @@
+# Revit Families — parametric content library
+
+**David Keidan** · Revit family developer · Israel
+
+משפחות Revit פרמטריות: ריהוט, ציוד מעבדה, אלמנטים אדריכליים ותגיות.
+
+67 loadable Revit families I built for real projects: a clinic fit-out, a brewery laboratory and offices, a factory gatehouse facade, and a residential interiors library. Everything here is my own work — no manufacturer downloads.
+
+| Families | Types | Custom parameters | Parameters driven by formulas |
+|---|---|---|---|
+| 67 | 223 | 997 | 200 |
+
+## Highlights
+
+### Cabinet Parametric
+
+<img src="docs/img/NLX_Furniture_Floor_Cabinet-Parametric.png" width="420" alt="Cabinet Parametric">
+
+`Furniture/NLX_Furniture_Floor_Cabinet-Parametric.rfa` · Furniture · Level-based
+
+- 78 types, 93 custom parameters, 75 of them driven by formulas
+- [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_cabinet-parametric)
+
+### Shelving Unit Parametric
+
+<img src="docs/img/NLX_Furniture_Floor_Shelving-Unit-Parametric.png" width="420" alt="Shelving Unit Parametric">
+
+`Furniture/NLX_Furniture_Floor_Shelving-Unit-Parametric.rfa` · Furniture · Level-based
+
+- 20 types, 40 custom parameters, 26 of them driven by formulas
+- [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_shelving-unit-parametric)
+
+### Reception Desk L Shaped
+
+<img src="docs/img/NLX_Furniture_Floor_Reception-Desk-L-Shaped.png" width="420" alt="Reception Desk L Shaped">
+
+`Furniture/NLX_Furniture_Floor_Reception-Desk-L-Shaped.rfa` · Furniture · Level-based
+
+- 2 types, 42 custom parameters, 14 of them driven by formulas, 3 nested families
+- [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_reception-desk-l-shaped)
+
+### Mirror A40 With Tube Rails
+
+<img src="docs/img/NLX_Equipment_Wall_Mirror-A40-With-Tube-Rails.png" width="420" alt="Mirror A40 With Tube Rails">
+
+`Plumbing/NLX_Equipment_Wall_Mirror-A40-With-Tube-Rails.rfa` · Mechanical Equipment · Hosted (wall / ceiling)
+
+- 2 types, 33 custom parameters, 21 of them driven by formulas
+- [Parameter table](docs/PARAMETERS.md#nlx_equipment_wall_mirror-a40-with-tube-rails)
+
+### Bed Parametric
+
+<img src="docs/img/NLX_Furniture_Floor_Bed-Parametric.png" width="420" alt="Bed Parametric">
+
+`Furniture/NLX_Furniture_Floor_Bed-Parametric.rfa` · Furniture · Level-based
+
+- 4 types, 77 custom parameters, 9 of them driven by formulas, 2 nested families
+- [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_bed-parametric)
+
+### Desk With Pedestal
+
+<img src="docs/img/NLX_Furniture_Floor_Desk-With-Pedestal.png" width="420" alt="Desk With Pedestal">
+
+`Furniture/NLX_Furniture_Floor_Desk-With-Pedestal.rfa` · Furniture · Level-based
+
+- 9 types, 34 custom parameters, 3 of them driven by formulas, 2 nested families
+- [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_desk-with-pedestal)
+
+## Gallery
+
+### Furniture (28)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Archive-Cabinet.rfa"><img src="docs/img/NLX_Furniture_Floor_Archive-Cabinet.png" alt="Archive Cabinet"></a><br><b>Archive Cabinet</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Bed-Parametric.rfa"><img src="docs/img/NLX_Furniture_Floor_Bed-Parametric.png" alt="Bed Parametric"></a><br><b>Bed Parametric</b><br><sub>4 types · 77 params · 9 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Bench-SK-1500.rfa"><img src="docs/img/NLX_Furniture_Floor_Bench-SK-1500.png" alt="Bench SK 1500"></a><br><b>Bench SK 1500</b><br><sub>1 types · 13 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Cabinet-Parametric.rfa"><img src="docs/img/NLX_Furniture_Floor_Cabinet-Parametric.png" alt="Cabinet Parametric"></a><br><b>Cabinet Parametric</b><br><sub>78 types · 93 params · 75 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Desk-With-Pedestal.rfa"><img src="docs/img/NLX_Furniture_Floor_Desk-With-Pedestal.png" alt="Desk With Pedestal"></a><br><b>Desk With Pedestal</b><br><sub>9 types · 34 params · 3 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Dining-Table.rfa"><img src="docs/img/NLX_Furniture_Floor_Dining-Table.png" alt="Dining Table"></a><br><b>Dining Table</b><br><sub>6 types · 7 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Folding-Table.rfa"><img src="docs/img/NLX_Furniture_Floor_Folding-Table.png" alt="Folding Table"></a><br><b>Folding Table</b><br><sub>6 types · 21 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Hotel-Desk-With-Minibar.rfa"><img src="docs/img/NLX_Furniture_Floor_Hotel-Desk-With-Minibar.png" alt="Hotel Desk With Minibar"></a><br><b>Hotel Desk With Minibar</b><br><sub>0 types · 14 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Hotel-Minibar-Cabinet.rfa"><img src="docs/img/NLX_Furniture_Floor_Hotel-Minibar-Cabinet.png" alt="Hotel Minibar Cabinet"></a><br><b>Hotel Minibar Cabinet</b><br><sub>1 types · 14 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Lectern.rfa"><img src="docs/img/NLX_Furniture_Floor_Lectern.png" alt="Lectern"></a><br><b>Lectern</b><br><sub>2 types · 7 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Locker-2-Section.rfa"><img src="docs/img/NLX_Furniture_Floor_Locker-2-Section.png" alt="Locker 2 Section"></a><br><b>Locker 2 Section</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Mobile-Flipchart.rfa"><img src="docs/img/NLX_Furniture_Floor_Mobile-Flipchart.png" alt="Mobile Flipchart"></a><br><b>Mobile Flipchart</b><br><sub>2 types · 12 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Office-Cabinet-NWT-0714.rfa"><img src="docs/img/NLX_Furniture_Floor_Office-Cabinet-NWT-0714.png" alt="Office Cabinet NWT 0714"></a><br><b>Office Cabinet NWT 0714</b><br><sub>2 types · 7 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Platform-Trolley.rfa"><img src="docs/img/NLX_Furniture_Floor_Platform-Trolley.png" alt="Platform Trolley"></a><br><b>Platform Trolley</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Portable-Display-Stand.rfa"><img src="docs/img/NLX_Furniture_Floor_Portable-Display-Stand.png" alt="Portable Display Stand"></a><br><b>Portable Display Stand</b><br><sub>1 types · 4 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Pouf.rfa"><img src="docs/img/NLX_Furniture_Floor_Pouf.png" alt="Pouf"></a><br><b>Pouf</b><br><sub>1 types · 12 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Reception-Desk-1600.rfa"><img src="docs/img/NLX_Furniture_Floor_Reception-Desk-1600.png" alt="Reception Desk 1600"></a><br><b>Reception Desk 1600</b><br><sub>1 types · 9 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Reception-Desk-L-Shaped.rfa"><img src="docs/img/NLX_Furniture_Floor_Reception-Desk-L-Shaped.png" alt="Reception Desk L Shaped"></a><br><b>Reception Desk L Shaped</b><br><sub>2 types · 42 params · 14 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Rug-Parametric.rfa"><img src="docs/img/NLX_Furniture_Floor_Rug-Parametric.png" alt="Rug Parametric"></a><br><b>Rug Parametric</b><br><sub>7 types · 17 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Shelving-MS-Pro.rfa"><img src="docs/img/NLX_Furniture_Floor_Shelving-MS-Pro.png" alt="Shelving MS Pro"></a><br><b>Shelving MS Pro</b><br><sub>3 types · 17 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Shelving-Unit-Parametric.rfa"><img src="docs/img/NLX_Furniture_Floor_Shelving-Unit-Parametric.png" alt="Shelving Unit Parametric"></a><br><b>Shelving Unit Parametric</b><br><sub>20 types · 40 params · 26 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Shelving-Warehouse.rfa"><img src="docs/img/NLX_Furniture_Floor_Shelving-Warehouse.png" alt="Shelving Warehouse"></a><br><b>Shelving Warehouse</b><br><sub>2 types · 17 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_Sofa-Corner-Modular.rfa"><img src="docs/img/NLX_Furniture_Floor_Sofa-Corner-Modular.png" alt="Sofa Corner Modular"></a><br><b>Sofa Corner Modular</b><br><sub>1 types · 28 params · 5 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_TV-Console-Parametric.rfa"><img src="docs/img/NLX_Furniture_Floor_TV-Console-Parametric.png" alt="TV Console Parametric"></a><br><b>TV Console Parametric</b><br><sub>1 types · 25 params · 4 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Floor_WC-Frame-Cladding-With-Doors.rfa"><img src="docs/img/NLX_Furniture_Floor_WC-Frame-Cladding-With-Doors.png" alt="WC Frame Cladding With Doors"></a><br><b>WC Frame Cladding With Doors</b><br><sub>1 types · 7 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Wall_Bookcase-Modular.rfa"><img src="docs/img/NLX_Furniture_Wall_Bookcase-Modular.png" alt="Bookcase Modular"></a><br><b>Bookcase Modular</b><br><sub>2 types · 27 params · 7 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Wall_Mirror-Rounded.rfa"><img src="docs/img/NLX_Furniture_Wall_Mirror-Rounded.png" alt="Mirror Rounded"></a><br><b>Mirror Rounded</b><br><sub>1 types · 6 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Furniture/NLX_Furniture_Wall_Vanity-Worktop.rfa"><img src="docs/img/NLX_Furniture_Wall_Vanity-Worktop.png" alt="Vanity Worktop"></a><br><b>Vanity Worktop</b><br><sub>1 types · 4 params · 0 formulas</sub></td>
+</tr>
+</table>
+
+### Laboratory furniture and equipment (11)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Drying-Cabinet.rfa"><img src="docs/img/NLX_Furniture_Floor_Drying-Cabinet.png" alt="Drying Cabinet"></a><br><b>Drying Cabinet</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Glassware-Cabinet.rfa"><img src="docs/img/NLX_Furniture_Floor_Glassware-Cabinet.png" alt="Glassware Cabinet"></a><br><b>Glassware Cabinet</b><br><sub>2 types · 11 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Lab-Bench.rfa"><img src="docs/img/NLX_Furniture_Floor_Lab-Bench.png" alt="Lab Bench"></a><br><b>Lab Bench</b><br><sub>1 types · 28 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Lab-Stool.rfa"><img src="docs/img/NLX_Furniture_Floor_Lab-Stool.png" alt="Lab Stool"></a><br><b>Lab Stool</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Laminar-Flow-Cabinet.rfa"><img src="docs/img/NLX_Furniture_Floor_Laminar-Flow-Cabinet.png" alt="Laminar Flow Cabinet"></a><br><b>Laminar Flow Cabinet</b><br><sub>2 types · 6 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Shelving-ST-12.rfa"><img src="docs/img/NLX_Furniture_Floor_Shelving-ST-12.png" alt="Shelving ST 12"></a><br><b>Shelving ST 12</b><br><sub>2 types · 9 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Furniture_Floor_Tasting-Booth.rfa"><img src="docs/img/NLX_Furniture_Floor_Tasting-Booth.png" alt="Tasting Booth"></a><br><b>Tasting Booth</b><br><sub>2 types · 13 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Generic_Floor_Balance-Table-LK-600.rfa"><img src="docs/img/NLX_Generic_Floor_Balance-Table-LK-600.png" alt="Balance Table LK 600"></a><br><b>Balance Table LK 600</b><br><sub>2 types · 10 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Generic_Floor_Fume-Hood-LK-1500.rfa"><img src="docs/img/NLX_Generic_Floor_Fume-Hood-LK-1500.png" alt="Fume Hood LK 1500"></a><br><b>Fume Hood LK 1500</b><br><sub>2 types · 8 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Generic_Floor_Reagent-Cabinet-LK-600.rfa"><img src="docs/img/NLX_Generic_Floor_Reagent-Cabinet-LK-600.png" alt="Reagent Cabinet LK 600"></a><br><b>Reagent Cabinet LK 600</b><br><sub>1 types · 15 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Laboratory/NLX_Generic_Floor_Shelf-Table-1500.rfa"><img src="docs/img/NLX_Generic_Floor_Shelf-Table-1500.png" alt="Shelf Table 1500"></a><br><b>Shelf Table 1500</b><br><sub>2 types · 7 params · 0 formulas</sub></td>
+</tr>
+</table>
+
+### Interior wall panels (4)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Interior-Panels/NLX_Furniture_Face_Soft-Wall-Panel.rfa"><img src="docs/img/NLX_Furniture_Face_Soft-Wall-Panel.png" alt="Soft Wall Panel"></a><br><b>Soft Wall Panel</b><br><sub>1 types · 17 params · 1 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Interior-Panels/NLX_Furniture_Wall_Panel-Vertical-Joints.rfa"><img src="docs/img/NLX_Furniture_Wall_Panel-Vertical-Joints.png" alt="Panel Vertical Joints"></a><br><b>Panel Vertical Joints</b><br><sub>2 types · 20 params · 13 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Interior-Panels/NLX_Generic_Floor_MDF-Panel-Linear-Light.rfa"><img src="docs/img/NLX_Generic_Floor_MDF-Panel-Linear-Light.png" alt="MDF Panel Linear Light"></a><br><b>MDF Panel Linear Light</b><br><sub>1 types · 26 params · 5 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Interior-Panels/NLX_Generic_Floor_MDF-Slat-Panel-Linear-Light.rfa"><img src="docs/img/NLX_Generic_Floor_MDF-Slat-Panel-Linear-Light.png" alt="MDF Slat Panel Linear Light"></a><br><b>MDF Slat Panel Linear Light</b><br><sub>1 types · 26 params · 5 formulas</sub></td>
+</tr>
+</table>
+
+### Architecture: facade, canopy, wall-hosted elements, profiles (9)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Face_Gypsum-Box-For-WC-Frame.rfa"><img src="docs/img/NLX_Generic_Face_Gypsum-Box-For-WC-Frame.png" alt="Gypsum Box For WC Frame"></a><br><b>Gypsum Box For WC Frame</b><br><sub>2 types · 12 params · 3 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Level_Entrance-Canopy.rfa"><img src="docs/img/NLX_Generic_Level_Entrance-Canopy.png" alt="Entrance Canopy"></a><br><b>Entrance Canopy</b><br><sub>1 types · 2 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Level_Facade-Expanded-Metal-Screen.rfa"><img src="docs/img/NLX_Generic_Level_Facade-Expanded-Metal-Screen.png" alt="Facade Expanded Metal Screen"></a><br><b>Facade Expanded Metal Screen</b><br><sub>0 types · 15 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Wall_Decor-Grille-1500.rfa"><img src="docs/img/NLX_Generic_Wall_Decor-Grille-1500.png" alt="Decor Grille 1500"></a><br><b>Decor Grille 1500</b><br><sub>1 types · 5 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Wall_Decor-Grille-3570.rfa"><img src="docs/img/NLX_Generic_Wall_Decor-Grille-3570.png" alt="Decor Grille 3570"></a><br><b>Decor Grille 3570</b><br><sub>2 types · 5 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Wall_Logo-Sign-800.rfa"><img src="docs/img/NLX_Generic_Wall_Logo-Sign-800.png" alt="Logo Sign 800"></a><br><b>Logo Sign 800</b><br><sub>1 types · 2 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Generic_Wall_Parametric-Frame.rfa"><img src="docs/img/NLX_Generic_Wall_Parametric-Frame.png" alt="Parametric Frame"></a><br><b>Parametric Frame</b><br><sub>1 types · 6 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Profile_Cornice-3-Step.rfa"><img src="docs/img/NLX_Profile_Cornice-3-Step.png" alt="Cornice 3 Step"></a><br><b>Cornice 3 Step</b><br><sub>0 types · 0 params · 0 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Architecture/NLX_Profile_Wall-Cap-450.rfa"><img src="docs/img/NLX_Profile_Wall-Cap-450.png" alt="Wall Cap 450"></a><br><b>Wall Cap 450</b><br><sub>3 types · 0 params · 0 formulas</sub></td>
+</tr>
+</table>
+
+### Plumbing (4)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Plumbing/NLX_Equipment_Wall_Mirror-A40-With-Tube-Rails.rfa"><img src="docs/img/NLX_Equipment_Wall_Mirror-A40-With-Tube-Rails.png" alt="Mirror A40 With Tube Rails"></a><br><b>Mirror A40 With Tube Rails</b><br><sub>2 types · 33 params · 21 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Plumbing/NLX_Plumbing_Face_Stone-Basin-Bowl.rfa"><img src="docs/img/NLX_Plumbing_Face_Stone-Basin-Bowl.png" alt="Stone Basin Bowl"></a><br><b>Stone Basin Bowl</b><br><sub>1 types · 0 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Plumbing/NLX_Plumbing_Wall_Acrylic-Basin-In-Worktop.rfa"><img src="docs/img/NLX_Plumbing_Wall_Acrylic-Basin-In-Worktop.png" alt="Acrylic Basin In Worktop"></a><br><b>Acrylic Basin In Worktop</b><br><sub>3 types · 9 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Plumbing/NLX_Plumbing_Wall_Water-Outlets-And-Drain.rfa"><img src="docs/img/NLX_Plumbing_Wall_Water-Outlets-And-Drain.png" alt="Water Outlets And Drain"></a><br><b>Water Outlets And Drain</b><br><sub>3 types · 9 params · 0 formulas</sub></td>
+</tr>
+</table>
+
+### Lighting (1)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Lighting/NLX_Lighting_Ceiling_Recessed-Track-With-Spots.rfa"><img src="docs/img/NLX_Lighting_Ceiling_Recessed-Track-With-Spots.png" alt="Recessed Track With Spots"></a><br><b>Recessed Track With Spots</b><br><sub>1 types · 11 params · 2 formulas</sub></td>
+</tr>
+</table>
+
+### Annotation: tags and title blocks (4)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Annotation/NLX_Tag_Room.rfa"><img src="docs/img/NLX_Tag_Room.png" alt="Room"></a><br><b>Room</b><br><sub>3 types · 3 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Annotation/NLX_Tag_Room-Card-IL.rfa"><img src="docs/img/NLX_Tag_Room-Card-IL.png" alt="Room Card IL"></a><br><b>Room Card IL</b><br><sub>1 types · 5 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Annotation/NLX_TitleBlock_A0-With-Table.rfa"><img src="docs/img/NLX_TitleBlock_A0-With-Table.png" alt="A0 With Table"></a><br><b>A0 With Table</b><br><sub>2 types · 17 params · 3 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Annotation/NLX_TitleBlock_A4.rfa"><img src="docs/img/NLX_TitleBlock_A4.png" alt="A4"></a><br><b>A4</b><br><sub>1 types · 0 params · 0 formulas</sub></td>
+</tr>
+</table>
+
+### Nested components (shared building blocks) (6)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Components/NLX_Casework_Wall_Parametric-Box.rfa"><img src="docs/img/NLX_Casework_Wall_Parametric-Box.png" alt="Parametric Box"></a><br><b>Parametric Box</b><br><sub>2 types · 7 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Components/NLX_Furniture_Component_Drawer.rfa"><img src="docs/img/NLX_Furniture_Component_Drawer.png" alt="Drawer"></a><br><b>Drawer</b><br><sub>1 types · 18 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Components/NLX_Furniture_Component_Drawer-Carcass.rfa"><img src="docs/img/NLX_Furniture_Component_Drawer-Carcass.png" alt="Drawer Carcass"></a><br><b>Drawer Carcass</b><br><sub>1 types · 20 params · 0 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Components/NLX_Furniture_Component_Handle.rfa"><img src="docs/img/NLX_Furniture_Component_Handle.png" alt="Handle"></a><br><b>Handle</b><br><sub>1 types · 9 params · 1 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Components/NLX_Furniture_Component_Seat.rfa"><img src="docs/img/NLX_Furniture_Component_Seat.png" alt="Seat"></a><br><b>Seat</b><br><sub>1 types · 12 params · 2 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Components/NLX_Furniture_Component_Shelf-Array.rfa"><img src="docs/img/NLX_Furniture_Component_Shelf-Array.png" alt="Shelf Array"></a><br><b>Shelf Array</b><br><sub>3 types · 7 params · 1 formulas</sub></td>
+</tr>
+</table>
+
+## Standard
+
+**File naming:** `NLX_<Category>_<Host>_<Description>[_<Size>]`
+
+| Field | Values |
+|---|---|
+| `NLX` | author code |
+| Category | `Furniture`, `Casework`, `Generic`, `Plumbing`, `Lighting`, `Equipment`, `Profile`, `Tag`, `TitleBlock` |
+| Host | `Floor`, `Wall`, `Ceiling`, `Face`, `Level`, `Component` (nested part) — omitted for 2D families |
+| Description | English, words joined with hyphens |
+
+**Parameters:** English names, element first and property last (`Drawer Height`, `Worktop Material`), visibility switches start with `Show` (`Show Back Panel`). Sizes are type parameters; materials are exposed as parameters, not hard-coded.
+
+**Types** carry the real sizes (`Wall Cabinet 600x300x700, 2 door, bottom 1450`) so the family schedules without extra input.
+
+**Previews:** every 3D family has an `NLX_Preview` isometric view used as the file thumbnail.
+
+Full parameter tables with formulas: [docs/PARAMETERS.md](docs/PARAMETERS.md).
+
+## Compatibility and known limits
+
+- Files are saved in **Revit 2026**. Revit cannot save to an older version; a 2025 set exists and older versions can be rebuilt on request.
+- Units: metric (mm).
+- 111 shared parameters in 4 families keep their original Russian names: they are bound to a shared parameter file used by project schedules and cannot be renamed in place.
+- Material names and a few nested annotation symbols are still in Russian.
+- These are portfolio samples from live projects, not a manufacturer-certified library.
+
+## What I do
+
+Parametric families from a manufacturer catalogue, drawings or a sketch; type catalogues; nested and shared components; tags and title blocks; clean-up and standardisation of existing libraries; pyRevit / Dynamo automation around family production.
+
+Contact: [github.com/Neoluxer](https://github.com/Neoluxer)
