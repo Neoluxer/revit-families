@@ -215,11 +215,11 @@
 
 ## Israeli submission sheet (גרמושקה)
 
-A permit submission sheet in the Israeli format, produced in Revit for the factory gatehouse project NLX-IL-001: ground floor, first floor and roof plans, two sections, four elevations, 3D view and renders, all labelled in Hebrew. The profiles, canopy, facade screen and window families in this library come from this project.
+A permit submission sheet in the Israeli format, drawn in Revit for a 7-storey residential building (final project of the Revit 2026 course at ECI): site and ground floor plan on the survey, typical floor and roof plans, two sections and four elevations, all labelled in Hebrew.
 
-[![Submission sheet NLX-IL-001](docs/img/NLX-IL-001_submission-sheet.jpg)](docs/NLX-IL-001_submission-sheet.pdf)
+[![Submission sheet, 7-storey residential building](docs/img/Submission-sheet_residential-7-storey.jpg)](docs/Submission-sheet_residential-7-storey.pdf)
 
-[Open the sheet as PDF](docs/NLX-IL-001_submission-sheet.pdf)
+[Open the sheet as PDF](docs/Submission-sheet_residential-7-storey.pdf)
 
 ## Standard
 
