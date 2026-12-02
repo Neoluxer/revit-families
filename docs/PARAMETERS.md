@@ -2,6 +2,42 @@
 
 Custom (non built-in) parameters of every family. `T` = type parameter, `I` = instance parameter.
 
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76
+
+Generic Models · Face / work-plane based · 1 types
+
+Types: Iron 76 - 1260 x 0.8
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Application Code | Integer | I |  |  |
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Design Load kPa | Number | I |  |  |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1523 мм, NLX_Sheet Length < 11583 мм)` |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes | `if(not(Support Spacing From Catalogue), 0 мм, if(Application Code = 1, if(Design Load kPa < 0.485, Span Roof Low 048, if(Design Load kPa < 0.775, Span Roof Low 077, if(Design Load kPa < 1.105, Span Roof Low 110, 0 мм))), if(Application Code = 2, if(Design Load kPa < 0.485, Span Roof Steep 048, if(Design Load kPa < 0.775, Span Roof Steep 077, if(Design Load kPa < 1.105, Span Roof Steep 110, 0 мм))), if(Design Load kPa < 0.485, Span Wall 048, if(Design Load kPa < 0.775, Span Wall 077, if(Design Load kPa < 1.105, Span Wall 110, 0 мм))))))` |
+| NLX_Net Coverage Width | Length | T | yes | `NLX_Sheet Width - Side Lap Width` |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Side Lap Width | Length | T |  |  |
+| Span Roof Low 048 | Length | T |  |  |
+| Span Roof Low 077 | Length | T |  |  |
+| Span Roof Low 110 | Length | T |  |  |
+| Span Roof Steep 048 | Length | T |  |  |
+| Span Roof Steep 077 | Length | T |  |  |
+| Span Roof Steep 110 | Length | T |  |  |
+| Span Wall 048 | Length | T |  |  |
+| Span Wall 077 | Length | T |  |  |
+| Span Wall 110 | Length | T |  |  |
+| Support Spacing From Catalogue | Yes/No | T |  |  |
+| Unit Metre | Length | T |  |  |
+
 ## NLX_Furniture_Floor_Archive-Cabinet
 
 Furniture · Level-based · 2 types

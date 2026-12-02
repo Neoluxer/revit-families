@@ -4,11 +4,11 @@
 
 משפחות Revit פרמטריות: ריהוט, ציוד מעבדה, אלמנטים אדריכליים ותגיות.
 
-67 loadable Revit families I built for real projects: a clinic fit-out, a brewery laboratory and offices, a factory gatehouse facade, and a residential interiors library. Everything here is my own work — no manufacturer downloads.
+68 loadable Revit families I built for real projects: a clinic fit-out, a brewery laboratory and offices, a factory gatehouse facade, and a residential interiors library. Everything here is my own work — no manufacturer downloads.
 
 | Families | Types | Custom parameters | Parameters driven by formulas |
 |---|---|---|---|
-| 67 | 223 | 997 | 200 |
+| 68 | 224 | 1024 | 206 |
 
 ## Highlights
 
@@ -66,7 +66,23 @@
 - 9 types, 34 custom parameters, 3 of them driven by formulas, 2 nested families
 - [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_desk-with-pedestal)
 
+## Manufacturer content sample
+
+**Palram SUNTUF Iron 76** corrugated polycarbonate sheet, built from the manufacturer's public data sheet: a type catalogue with 16 sizes, shared parameters, and a support-spacing lookup taken from the catalogue tables. Sources, checks and assumptions are in the [case notes](docs/CASE_Palram-SUNTUF-Iron-76.md).
+
+<img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.png" width="420" alt="Palram SUNTUF Iron 76 sheet">
+
+Independent sample from public data, not an official Palram library.
+
 ## Gallery
+
+### Manufacturer content, built from a public catalogue (1)
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.png" alt="Palram SUNTUF Iron 76"></a><br><b>Palram SUNTUF Iron 76</b><br><sub>1 types · 27 params · 6 formulas</sub></td>
+</tr>
+</table>
 
 ### Furniture (28)
 
