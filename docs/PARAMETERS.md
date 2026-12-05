@@ -4,19 +4,18 @@ Custom (non built-in) parameters of every family. `T` = type parameter, `I` = in
 
 ## NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76
 
-Generic Models · Face / work-plane based · 1 types
+Generic Models · Face / work-plane based · 1 type in the file, 16 in the type catalogue
 
-Types: Iron 76 - 1260 x 0.8
+Type in the file: Iron 76 - 900 x 0.8
 
 | Parameter | Kind | T/I | Shared | Formula |
 |---|---|---|---|---|
-| Application Code | Integer | I |  |  |
 | Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
-| Design Load kPa | Number | I |  |  |
 | Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1523 мм, NLX_Sheet Length < 11583 мм)` |
+| NLX_Article | Text | I | yes |  |
 | NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
-| NLX_Max Support Spacing | Length | I | yes | `if(not(Support Spacing From Catalogue), 0 мм, if(Application Code = 1, if(Design Load kPa < 0.485, Span Roof Low 048, if(Design Load kPa < 0.775, Span Roof Low 077, if(Design Load kPa < 1.105, Span Roof Low 110, 0 мм))), if(Application Code = 2, if(Design Load kPa < 0.485, Span Roof Steep 048, if(Design Load kPa < 0.775, Span Roof Steep 077, if(Design Load kPa < 1.105, Span Roof Steep 110, 0 мм))), if(Design Load kPa < 0.485, Span Wall 048, if(Design Load kPa < 0.775, Span Wall 077, if(Design Load kPa < 1.105, Span Wall 110, 0 мм))))))` |
-| NLX_Net Coverage Width | Length | T | yes | `NLX_Sheet Width - Side Lap Width` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
 | NLX_Sheet Length | Length | I | yes |  |
 | NLX_Sheet Thickness | Length | T | yes |  |
 | NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
@@ -25,18 +24,162 @@ Types: Iron 76 - 1260 x 0.8
 | Profile Depth | Length | T |  |  |
 | Profile Pitch | Length | T |  |  |
 | Sheet Material | Material | T |  |  |
-| Side Lap Width | Length | T |  |  |
-| Span Roof Low 048 | Length | T |  |  |
-| Span Roof Low 077 | Length | T |  |  |
-| Span Roof Low 110 | Length | T |  |  |
-| Span Roof Steep 048 | Length | T |  |  |
-| Span Roof Steep 077 | Length | T |  |  |
-| Span Roof Steep 110 | Length | T |  |  |
-| Span Wall 048 | Length | T |  |  |
-| Span Wall 077 | Length | T |  |  |
-| Span Wall 110 | Length | T |  |  |
-| Support Spacing From Catalogue | Yes/No | T |  |  |
 | Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Greca-76
+
+Generic Models · Face / work-plane based · 1 type in the file, 16 in the type catalogue
+
+Type in the file: Greca 76 - 810 x 0.8
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1523 мм, NLX_Sheet Length < 11583 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Omega-76
+
+Generic Models · Face / work-plane based · 1 type in the file, 2 in the type catalogue
+
+Type in the file: Omega 76 - 1260 x 0.8
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1499 мм, NLX_Sheet Length < 11601 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Mini-32
+
+Generic Models · Face / work-plane based · 1 type in the file, 2 in the type catalogue
+
+Type in the file: Mini 32 - 480 x 0.8
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1499 мм, NLX_Sheet Length < 6001 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-American-107
+
+Generic Models · Face / work-plane based · 1 type in the file, 3 in the type catalogue
+
+Type in the file: American 107 - 1070 x 1.0
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1499 мм, NLX_Sheet Length < 11601 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Waves-177
+
+Generic Models · Face / work-plane based · 1 type in the file, 8 in the type catalogue
+
+Type in the file: Waves 177 - 920 x 1.0
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1499 мм, NLX_Sheet Length < 6001 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Generic_WorkPlane_Palram-SUNTUF-Industrial-250
+
+Generic Models · Face / work-plane based · 1 type in the file, 3 in the type catalogue
+
+Type in the file: Industrial 250 - 1063 x 1.0
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Corrugations | Number | T |  | `NLX_Sheet Width / Profile Pitch` |
+| Length Within Catalogue Range | Yes/No | I |  | `and(NLX_Sheet Length > 1499 мм, NLX_Sheet Length < 11601 мм)` |
+| NLX_Article | Text | I | yes |  |
+| NLX_Covered Area | Area | I | yes | `NLX_Net Coverage Width * NLX_Sheet Length` |
+| NLX_Max Support Spacing | Length | I | yes |  |
+| NLX_Net Coverage Width | Length | T | yes |  |
+| NLX_Sheet Length | Length | I | yes |  |
+| NLX_Sheet Thickness | Length | T | yes |  |
+| NLX_Sheet Weight kg | Number | I | yes | `NLX_Unit Weight kg per m2 * (NLX_Sheet Width / Unit Metre) * (NLX_Sheet Length / Unit Metre)` |
+| NLX_Sheet Width | Length | T | yes |  |
+| NLX_Unit Weight kg per m2 | Number | T | yes |  |
+| Profile Depth | Length | T |  |  |
+| Profile Pitch | Length | T |  |  |
+| Sheet Material | Material | T |  |  |
+| Unit Metre | Length | T |  |  |
+
+## NLX_Profile_Sheet-Section
+
+Profiles · nested sweep profile of the SUNTUF sheet families · 1 types
+
+Types: NLX_Sheet Profile
+
+| Parameter | Kind | T/I | Shared | Formula |
+|---|---|---|---|---|
+| Length | Length | T |  |  |
+| Thickness | Length | T |  |  |
 
 ## NLX_Furniture_Floor_Archive-Cabinet
 

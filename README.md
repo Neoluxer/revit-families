@@ -4,11 +4,11 @@
 
 משפחות Revit פרמטריות: ריהוט, ציוד מעבדה, אלמנטים אדריכליים ותגיות.
 
-68 loadable Revit families I built for real projects: a clinic fit-out, a brewery laboratory and offices, a factory gatehouse facade, and a residential interiors library. Everything here is my own work — no manufacturer downloads.
+74 loadable Revit families I built: a clinic fit-out, a brewery laboratory and offices, a factory gatehouse facade, a residential interiors library, and a manufacturer set made from public catalogues, Palram SUNTUF corrugated sheets, with a showcase template. Everything here is my own work — no manufacturer downloads.
 
 | Families | Types | Custom parameters | Parameters driven by formulas |
 |---|---|---|---|
-| 68 | 224 | 1024 | 206 |
+| 74 | 230 in the files, plus 50 in type catalogues | 1102 | 228 |
 
 ## Highlights
 
@@ -66,21 +66,43 @@
 - 9 types, 34 custom parameters, 3 of them driven by formulas, 2 nested families
 - [Parameter table](docs/PARAMETERS.md#nlx_furniture_floor_desk-with-pedestal)
 
-## Manufacturer content sample
+## Manufacturer content: Palram SUNTUF corrugated sheets
 
-**Palram SUNTUF Iron 76** corrugated polycarbonate sheet, built from the manufacturer's public data sheet: a type catalogue with 16 sizes, shared parameters, and a support-spacing lookup taken from the catalogue tables. Sources, checks and assumptions are in the [case notes](docs/CASE_Palram-SUNTUF-Iron-76.md).
+Seven families of corrugated polycarbonate sheet built from the manufacturer’s public catalogues, 50 catalogue types in all, and a showcase template that holds every type as a sample, seven roofs sloped from 10 to 50 % with the sheets laid on them, and four live schedules. Sources, checks and assumptions are in the [case notes](docs/CASE_Palram-SUNTUF.md).
 
-<img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.png" width="420" alt="Palram SUNTUF Iron 76 sheet">
+[![Showcase template: fifty sheet samples and seven sloped roofs, one colour per profile](docs/img/palram/Showcase.png)](docs/CASE_Palram-SUNTUF.md)
 
-Independent sample from public data, not an official Palram library.
+| Family | Shape | Pitch / depth, mm | Sheet widths, mm | Thickness, mm | Catalogue types |
+|---|---|---|---|---|---|
+| [Iron 76](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.rfa) | sinusoidal | 76 / 16 | 660, 860, 900, 1260 | 0.8, 1.0, 1.2, 1.5 | 16 |
+| [Greca 76](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Greca-76.rfa) | trapezoidal | 76 / 18 | 810, 1040, 1260, 1870 | 0.8, 1.0, 1.2, 1.5 | 16 |
+| [Omega 76](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Omega-76.rfa) | rib and flat | 76 / 15 | 1260, 1870 | 0.8 | 2 |
+| [Mini 32](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Mini-32.rfa) | sinusoidal | 32 / 9 | 480, 1040 | 0.8 | 2 |
+| [American 4.2" (107)](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-American-107.rfa) | sinusoidal | 107 / 27 | 1070 | 1.0, 1.2, 1.5 | 3 |
+| [5.6 Waves (177)](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Waves-177.rfa) | sinusoidal | 177 / 51 | 920, 1100 | 1.0, 1.2, 1.5, 2.0 | 8 |
+| [Industrial 100 (250)](families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Industrial-250.rfa) | trapezoidal with stiffening ribs | 250 / 40 | 1063 | 1.0, 1.2, 1.5 | 3 |
+
+- **Template:** [`templates/NLX_Palram-SUNTUF_Template_r2026_v1.2.rte`](templates/NLX_Palram-SUNTUF_Template_r2026_v1.2.rte) (Revit 2026, metric, all text in English). It opens on a start page; the schedules count the 46 sheets on the roofs: 140.5 m², 187.2 kg.
+- **Type catalogues:** every family has a `.txt` catalogue of the same name, so only the types you pick enter the project.
+- **One architecture for all seven:** a wave path, a nested profile swept along it, and a void that trims the body to the sheet width. Each family has 15 custom parameters, 9 of them shared.
+
+Independent study project from public data, not an official Palram library. SUNTUF is a trademark of Palram Industries Ltd.
 
 ## Gallery
 
-### Manufacturer content, built from a public catalogue (1)
+### Manufacturer content, built from public catalogues (7)
 
 <table>
 <tr>
-<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.png" alt="Palram SUNTUF Iron 76"></a><br><b>Palram SUNTUF Iron 76</b><br><sub>1 types · 27 params · 6 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Iron-76_section.png" alt="Palram SUNTUF Iron 76, cross-section"></a><br><b>Palram SUNTUF Iron 76</b><br><sub>16 catalogue types · 15 params · 4 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Greca-76.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Greca-76_section.png" alt="Palram SUNTUF Greca 76, cross-section"></a><br><b>Palram SUNTUF Greca 76</b><br><sub>16 catalogue types · 15 params · 4 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Omega-76.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Omega-76_section.png" alt="Palram SUNTUF Omega 76, cross-section"></a><br><b>Palram SUNTUF Omega 76</b><br><sub>2 catalogue types · 15 params · 4 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Mini-32.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Mini-32_section.png" alt="Palram SUNTUF Mini 32, cross-section"></a><br><b>Palram SUNTUF Mini 32</b><br><sub>2 catalogue types · 15 params · 4 formulas</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-American-107.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-American-107_section.png" alt="Palram SUNTUF American 4.2 (107), cross-section"></a><br><b>Palram SUNTUF American 4.2&quot; (107)</b><br><sub>3 catalogue types · 15 params · 4 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Waves-177.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Waves-177_section.png" alt="Palram SUNTUF 5.6 Waves (177), cross-section"></a><br><b>Palram SUNTUF 5.6 Waves (177)</b><br><sub>8 catalogue types · 15 params · 4 formulas</sub></td>
+<td width="25%" valign="top"><a href="families/Manufacturer/NLX_Generic_WorkPlane_Palram-SUNTUF-Industrial-250.rfa"><img src="docs/img/NLX_Generic_WorkPlane_Palram-SUNTUF-Industrial-250_section.png" alt="Palram SUNTUF Industrial 100 (250), cross-section"></a><br><b>Palram SUNTUF Industrial 100 (250)</b><br><sub>3 catalogue types · 15 params · 4 formulas</sub></td>
 </tr>
 </table>
 
@@ -245,7 +267,7 @@ A permit submission sheet in the Israeli format, drawn in Revit for a 7-storey r
 |---|---|
 | `NLX` | author code |
 | Category | `Furniture`, `Casework`, `Generic`, `Plumbing`, `Lighting`, `Equipment`, `Profile`, `Tag`, `TitleBlock` |
-| Host | `Floor`, `Wall`, `Ceiling`, `Face`, `Level`, `Component` (nested part) — omitted for 2D families |
+| Host | `Floor`, `Wall`, `Ceiling`, `Face`, `Level`, `WorkPlane`, `Component` (nested part) — omitted for 2D families |
 | Description | English, words joined with hyphens |
 
 **Parameters:** English names, element first and property last (`Drawer Height`, `Worktop Material`), visibility switches start with `Show` (`Show Back Panel`). Sizes are type parameters; materials are exposed as parameters, not hard-coded.
@@ -262,10 +284,10 @@ Full parameter tables with formulas: [docs/PARAMETERS.md](docs/PARAMETERS.md).
 - Units: metric (mm).
 - 111 shared parameters in 4 families keep their original Russian names: they are bound to a shared parameter file used by project schedules and cannot be renamed in place.
 - Material names and a few nested annotation symbols are still in Russian.
-- These are portfolio samples from live projects, not a manufacturer-certified library.
+- These are portfolio samples from live projects and a study set, not a manufacturer-certified library.
 
 ## What I do
 
-Parametric families from a manufacturer catalogue, drawings or a sketch; type catalogues; nested and shared components; tags and title blocks; clean-up and standardisation of existing libraries; pyRevit / Dynamo automation around family production.
+Parametric families from a manufacturer catalogue, drawings or a sketch; type catalogues; showcase templates with schedules; nested and shared components; tags and title blocks; clean-up and standardisation of existing libraries; pyRevit / Dynamo automation around family production.
 
 Contact: [github.com/Neoluxer](https://github.com/Neoluxer)
