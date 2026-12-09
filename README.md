@@ -95,16 +95,16 @@ Independent study project from public data, not an official Palram library. SUNT
 [NLX_Mmd_door.rfa](families/Mmd/NLX_Mmd_door.rfa) is a wall-hosted steel swing door for the apartment protected space (Mamad), with a [type catalogue](families/Mmd/NLX_Mmd_door.txt). It is newer than the 74 families counted above.
 
 - The leaf closes onto the frame and overlaps the opening: `Leaf Width = Width + 2 * Leaf Overlap` (868 mm for an 800 mm clear opening).
-- The frame runs through the full wall thickness; the Mamad floor step (20 mm) is one parameter that drives the threshold, the leaf height and the rough height.
+- The frame follows the host wall thickness; the threshold step (20 mm by default) is one parameter that drives the threshold, the leaf height and the rough height.
 - Two checks inside the family: `Check Wall OK` (host wall not thinner than 200 mm, read through a reporting parameter) and `Check Width OK` (clear width 700 to 900 mm).
 - Optional vent flange above the frame (`Vent Flange`), plan swing symbol that follows the leaf width, handles on both sides.
 - 20 custom parameters, 6 formulas, 2 types in the file (70x200, 80x200) and 3 in the catalogue.
 
-Tested in walls of 150, 200, 300 and 400 mm: the wall check fails only at 150.
+Tested with the 80x200 type in walls of 150, 200, 300 and 400 mm: the wall check says No only at 150.
 
 ![Mamad door in four wall thicknesses, plan](docs/img/NLX_Mmd_door_plan_walls.png)
 
-Limits: dimensions come from public manufacturer drawings and several are assumptions (frame head, top overlap, flange position), marked by `Data Verified = No`. The check parameters are not shared yet, so they cannot be scheduled. The flange does not cut the wall. This is a preliminary geometry aid, not a compliance tool; it is an independent project, not manufacturer content.
+Limits: dimensions come from public manufacturer drawings and several are assumptions (frame head, top overlap, flange position), marked by `Data Verified = No`. The check parameters are not shared yet, so they cannot be scheduled. The flange does not cut the wall and the handle is a placeholder block. The 200 mm and 700 to 900 mm limits are working numbers, not yet checked against the regulation text; the 20 mm step is an assumption. This is a preliminary geometry aid, not a compliance tool; it is an independent project, not manufacturer content.
 
 ## Gallery
 
